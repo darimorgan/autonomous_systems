@@ -1,0 +1,17 @@
+.env.local
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Notebooks
+ .ipynb_checkpoints/
