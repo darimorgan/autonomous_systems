@@ -13,9 +13,9 @@ Autonomous Systems B Lab.
 ## FFNN Training Results
 
 | Epoch | Training loss | Validation accuracy |
-| --- | ---: | ---: |
-| 1 | 0.5872 | 89.40% |
-| 2 | 0.3002 | 91.34% |
-| 3 | 0.2487 | 92.90% |
+| --- | ---: |--------------------:|
+| 1 | 0.5872 |              89.40% |
+| 2 | 0.3002 |              91.36% |
+| 3 | 0.2487 |              92.92% |
 
-**Final test accuracy:** 93.54%.
+**Final test accuracy:** 93.57%.
