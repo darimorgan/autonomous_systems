@@ -49,5 +49,3 @@
 - **Optimization stability:** Learning rate 0.05 gave the best results among the tested values. Repeating the experiment with seed 42 produced identical validation accuracy (96.46%). Seed 123 gave 96.82%, a difference of 0.36 percentage points.
 - **Main comparison:** The CNN outperformed the FFNN by 3.53 percentage points in test accuracy. Batch size 32 achieved higher validation accuracy (97.40%), while batch size 256 was faster (9.99 s vs. 19.44 s).
 - **Limitations:** Results come from MNIST and one fixed validation split, so they may not generalize to other datasets. Three training epochs may not capture eventual convergence. Runtime was measured in two runs per configuration, but system load was not controlled. The single late-epoch validation decline is insufficient to confirm persistent overfitting.
-
-**References:** [LeCun et al. (1998), *Proc. IEEE*](https://doi.org/10.1109/5.726791); [Deng (2012), *IEEE Signal Processing Magazine*](https://doi.org/10.1109/MSP.2012.2211477); [torchvision MNIST documentation](https://docs.pytorch.org/vision/main/generated/torchvision.datasets.MNIST.html).
